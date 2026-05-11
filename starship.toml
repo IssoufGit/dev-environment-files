@@ -1,0 +1,36 @@
+add_newline = false
+
+format = """\
+[](fg:#3b4252)\
+$directory\
+[](fg:#3b4252 bg:#4c566a)\
+$git_branch\
+$git_status\
+[](fg:#4c566a bg:#2f3542)\
+$python\
+[](fg:#2f3542)
+$character"""
+
+[directory]
+truncate_to_repo = false
+style = "bg:#3b4252 fg:#7dcfff"
+format = "[ $path ]($style)"
+
+[git_branch]
+symbol = " "
+style = "bg:#4c566a fg:#eceff4"
+format = "[ $symbol$branch ]($style)"
+
+[git_status]
+style = "bg:#4c566a fg:#ff6b6b"
+format = "[$all_status$ahead_behind ]($style)"
+
+[python]
+detect_extensions = []
+detect_files = []
+detect_folders = []
+style = "bg:#2f3542 fg:#9ece6a"
+format = "[ 🐍 $virtualenv ]($style)"
+
+[character]
+success_symbol = "[❯](bold green)"
